@@ -14,4 +14,4 @@ jobs:
         with:
           persist-credentials: false
       - name: Check JavaScript types and card layouts
-        run: node .github/check.mjs
+        run: npm exec --yes --ignore-scripts --package=typescript@5.9.3 -- node .github/check.mjs
